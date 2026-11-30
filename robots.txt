@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dsc-martin.github.io/intelligent-decision-2026/sitemap.xml
